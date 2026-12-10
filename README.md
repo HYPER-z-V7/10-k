@@ -3,7 +3,7 @@
 『 NEXT-GEN GAMING EXPERIENCE 』
 
 <p align="center">
-  <img src="assets/rihan-x-logo.png" width="180" alt="RIHAN X LIVE Logo">
+  <img src="assets/rihan_x_live.jpg" width="180" alt="RIHAN X LIVE Logo">
 </p><p align="center">
   <b>🔥 PREMIUM UI • ⚡ HIGH PERFORMANCE • 🎮 GAMING EXPERIENCE</b>
 </p><p align="center">
